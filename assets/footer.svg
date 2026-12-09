@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="100" viewBox="0 0 854 100">
+  <defs>
+    <linearGradient id="ocean_foot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="52%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="ocean_foot_2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(180 427 50)">
+    <path fill="url(#ocean_foot_2)" opacity="0.48">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        values="M0 0L0 26Q213.5 64 427 34T854 58L854 0Z;
+                M0 0L0 48Q213.5 62 427 42T854 32L854 0Z;
+                M0 0L0 66Q213.5 36 427 66T854 34L854 0Z;
+                M0 0L0 26Q213.5 64 427 34T854 58L854 0Z"/>
+    </path>
+    <path fill="url(#ocean_foot)" opacity="0.58">
+      <animate attributeName="d" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-9s"
+        values="M0 0L0 38Q213.5 80 427 52T854 62L854 0Z;
+                M0 0L0 52Q213.5 22 427 24T854 44L854 0Z;
+                M0 0L0 46Q213.5 28 427 54T854 66L854 0Z;
+                M0 0L0 38Q213.5 80 427 52T854 62L854 0Z"/>
+    </path>
+  </g>
+</svg>

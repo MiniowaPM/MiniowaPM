@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
+          .dot{animation:ping 1.8s ease-in-out infinite}
+          @keyframes ping{0%,100%{opacity:1;r:4}50%{opacity:.4;r:6}}
+          .chk{stroke-dasharray:30;stroke-dashoffset:30;animation:ok 3.4s ease-in-out infinite}
+          @keyframes ok{0%,15%{stroke-dashoffset:30}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:30}}
+        </style><rect x=".5" y=".5" width="419" height="135" rx="14" fill="#161b22" stroke="#30363d"/><defs><clipPath id="ticketmaster_tile"><rect width="104" height="104" rx="12"/></clipPath></defs><svg x="16" y="16" width="104" height="104" viewBox="0 0 104 104"><g clip-path="url(#ticketmaster_tile)"><rect width="104" height="104" fill="#0c1726"/>
+          <path d="M16 32 H88 V45 A7 7 0 0 0 88 59 V72 H16 V59 A7 7 0 0 0 16 45 Z"
+                fill="#112840" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="64" y1="34" x2="64" y2="70" stroke="#2c4e70" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <rect x="24" y="42" width="30" height="5" rx="2.5" fill="#38bdf8" opacity="0.8"/>
+          <rect x="24" y="52" width="22" height="4" rx="2" fill="#64748b"/>
+          <rect x="24" y="60" width="26" height="4" rx="2" fill="#475569"/>
+          <path class="chk" d="M71 52 L75 56 L83 47" fill="none" stroke="#2dd4bf" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="dot" cx="84" cy="20" r="4" fill="#2dd4bf"/>
+        </g></svg><text x="140" y="44" fill="#e6edf3" font-size="18" font-weight="700">TicketMaster</text><text x="140" y="68" fill="#9da7b3" font-size="13">Headless browser queue monitor with</text><text x="140" y="86" fill="#9da7b3" font-size="13">real-time scraping &amp; instant alerts.</text><rect x="140" y="100" width="56" height="20" rx="10" fill="#21262d"/><text x="168.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Python</text><rect x="202" y="100" width="80" height="20" rx="10" fill="#21262d"/><text x="242.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Playwright</text><rect x="288" y="100" width="80" height="20" rx="10" fill="#21262d"/><text x="328.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Automation</text></svg>

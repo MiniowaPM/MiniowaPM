@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
+          .rot{animation:spin .9s linear infinite}
+          .r1{transform-origin:28px 28px}.r2{transform-origin:76px 28px}
+          .r3{transform-origin:28px 76px}.r4{transform-origin:76px 76px}
+          @keyframes spin{to{transform:rotate(360deg)}}
+          .scan{animation:sc 2.8s ease-in-out infinite}
+          @keyframes sc{0%,100%{opacity:.3}50%{opacity:1}}
+        </style><rect x=".5" y=".5" width="419" height="135" rx="14" fill="#161b22" stroke="#30363d"/><defs><clipPath id="drones_tile"><rect width="104" height="104" rx="12"/></clipPath></defs><svg x="16" y="16" width="104" height="104" viewBox="0 0 104 104"><g clip-path="url(#drones_tile)"><rect width="104" height="104" fill="#091826"/>
+          <g class="scan" stroke="#38bdf8" stroke-width="1.5" fill="none">
+            <path d="M12 22 V12 H22 M82 12 H92 V22 M92 82 V92 H82 M22 92 H12 V82"/>
+          </g>
+          <path d="M28 28 L76 76 M76 28 L28 76" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+          <circle class="rot r1" cx="28" cy="28" r="13" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="14 7"/>
+          <circle class="rot r2" cx="76" cy="28" r="13" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="14 7"/>
+          <circle class="rot r3" cx="28" cy="76" r="13" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="14 7"/>
+          <circle class="rot r4" cx="76" cy="76" r="13" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-dasharray="14 7"/>
+          <circle cx="28" cy="28" r="3" fill="#e0f2fe"/><circle cx="76" cy="28" r="3" fill="#e0f2fe"/>
+          <circle cx="28" cy="76" r="3" fill="#e0f2fe"/><circle cx="76" cy="76" r="3" fill="#e0f2fe"/>
+          <rect x="42" y="42" width="20" height="20" rx="6" fill="#0284c7" stroke="#7dd3fc" stroke-width="1.5"/>
+          <circle cx="52" cy="52" r="4" fill="#e0f2fe"/>
+        </g></svg><text x="140" y="44" fill="#e6edf3" font-size="18" font-weight="700">World of Drones</text><text x="140" y="68" fill="#9da7b3" font-size="13">GlobalLogic IoT drone platform with</text><text x="140" y="86" fill="#9da7b3" font-size="13">edge CV pipelines &amp; automated CI/CD.</text><rect x="140" y="100" width="36" height="20" rx="10" fill="#21262d"/><text x="158.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">IoT</text><rect x="182" y="100" width="60" height="20" rx="10" fill="#21262d"/><text x="212.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Edge AI</text><rect x="248" y="100" width="46" height="20" rx="10" fill="#21262d"/><text x="271.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">CI/CD</text></svg>

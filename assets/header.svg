@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="190" viewBox="0 0 854 190">
+  <style>
+    .title {
+      font-size: 50px;
+      font-weight: 700;
+      font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+      fill: #ffffff;
+    }
+    .sub {
+      font-size: 18px;
+      font-weight: 500;
+      font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+      fill: #e0f2fe;
+      letter-spacing: 0.4px;
+    }
+  </style>
+  <defs>
+    <linearGradient id="ocean_grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="52%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="ocean_grad_2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+    <filter id="txt_shadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#041524" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <g>
+    <path fill="url(#ocean_grad_2)" opacity="0.55">
+      <animate attributeName="d" dur="22s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        values="M0 0L0 118Q213.5 162 427 128T854 148L854 0Z;
+                M0 0L0 142Q213.5 152 427 132T854 122L854 0Z;
+                M0 0L0 156Q213.5 124 427 156T854 126L854 0Z;
+                M0 0L0 118Q213.5 162 427 128T854 148L854 0Z"/>
+    </path>
+    <path fill="url(#ocean_grad)" opacity="0.72">
+      <animate attributeName="d" dur="18s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1" begin="-9s"
+        values="M0 0L0 130Q213.5 174 427 140T854 152L854 0Z;
+                M0 0L0 145Q213.5 112 427 116T854 134L854 0Z;
+                M0 0L0 136Q213.5 118 427 146T854 158L854 0Z;
+                M0 0L0 130Q213.5 174 427 140T854 152L854 0Z"/>
+    </path>
+    <path fill="url(#ocean_grad)" opacity="0.4">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        keyTimes="0;0.5;1" calcMode="spline"
+        keySplines="0.4 0 0.2 1;0.4 0 0.2 1" begin="-4s"
+        values="M0 0L0 108Q213.5 142 427 116T854 138L854 0Z;
+                M0 0L0 132Q213.5 104 427 136T854 114L854 0Z;
+                M0 0L0 108Q213.5 142 427 116T854 138L854 0Z"/>
+    </path>
+  </g>
+  <text x="50%" y="37%" text-anchor="middle" dominant-baseline="middle" class="title" style="fill:#ffffff;" filter="url(#txt_shadow)">Mikołaj Mołodecki</text>
+  <text x="50%" y="59%" text-anchor="middle" dominant-baseline="middle" class="sub" style="fill:#e0f2fe;" filter="url(#txt_shadow)">Software Engineer · 3D Simulation</text>
+</svg>

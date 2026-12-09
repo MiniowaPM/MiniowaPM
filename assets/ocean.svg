@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
+          .hull{transform-origin:52px 52px;animation:bob 3.6s ease-in-out infinite}
+          @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(4deg)}}
+        </style><rect x=".5" y=".5" width="419" height="135" rx="14" fill="#161b22" stroke="#30363d"/><defs><clipPath id="ocean_tile"><rect width="104" height="104" rx="12"/></clipPath></defs><svg x="16" y="16" width="104" height="104" viewBox="0 0 104 104"><g clip-path="url(#ocean_tile)"><rect width="104" height="104" fill="#061826"/>
+          <defs>
+            <radialGradient id="ocean_moon" cx="76%" cy="22%" r="36%">
+              <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.7"/>
+              <stop offset="100%" stop-color="#061826" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="ocean_w1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0c4a6e"/>
+            </linearGradient>
+            <linearGradient id="ocean_w2" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#14b8a6"/>
+            </linearGradient>
+          </defs>
+          <rect width="104" height="104" fill="url(#ocean_moon)"/>
+          <circle cx="78" cy="22" r="8" fill="#bae6fd" opacity="0.85"/>
+          <path fill="url(#ocean_w1)" opacity="0.85">
+            <animate attributeName="d" dur="4.4s" repeatCount="indefinite"
+              values="M0 58 Q26 46 52 58 T104 58 L104 104 L0 104 Z;
+                      M0 54 Q26 66 52 54 T104 54 L104 104 L0 104 Z;
+                      M0 58 Q26 46 52 58 T104 58 L104 104 L0 104 Z"/>
+          </path>
+          <g class="hull">
+            <path d="M32 54 L72 54 L66 63 L38 63 Z" fill="#e0f2fe"/>
+            <path d="M44 54 L44 43 L60 43 L62 54 Z" fill="#7dd3fc"/>
+            <rect x="49" y="37" width="4" height="6" rx="1" fill="#38bdf8"/>
+          </g>
+          <path fill="url(#ocean_w2)" opacity="0.9">
+            <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
+              values="M0 68 Q26 78 52 68 T104 68 L104 104 L0 104 Z;
+                      M0 72 Q26 60 52 72 T104 72 L104 104 L0 104 Z;
+                      M0 68 Q26 78 52 68 T104 68 L104 104 Z"/>
+          </path>
+          <path fill="none" stroke="#99f6e4" stroke-width="1.5" opacity="0.75">
+            <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
+              values="M0 68 Q26 78 52 68 T104 68;
+                      M0 72 Q26 60 52 72 T104 72;
+                      M0 68 Q26 78 52 68 T104 68"/>
+          </path>
+        </g></svg><text x="140" y="44" fill="#e6edf3" font-size="18" font-weight="700">Ocean Simulation</text><text x="140" y="68" fill="#9da7b3" font-size="13">GPU Gerstner wave physics &amp; custom</text><text x="140" y="86" fill="#9da7b3" font-size="13">HLSL shaders running at 60+ FPS.</text><rect x="140" y="100" width="46" height="20" rx="10" fill="#21262d"/><text x="163.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Unity</text><rect x="192" y="100" width="45" height="20" rx="10" fill="#21262d"/><text x="214.5" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">HLSL</text><rect x="243" y="100" width="34" height="20" rx="10" fill="#21262d"/><text x="260.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">C#</text></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
+          .d1{animation:hi 3s infinite}.d2{animation:hi 3s .4s infinite}.d3{animation:hi 3s .8s infinite}
+          @keyframes hi{0%,100%{fill:#17324d}35%,60%{fill:#2dd4bf}}
+        </style><rect x=".5" y=".5" width="419" height="135" rx="14" fill="#161b22" stroke="#30363d"/><defs><clipPath id="matrixcalc_tile"><rect width="104" height="104" rx="12"/></clipPath></defs><svg x="16" y="16" width="104" height="104" viewBox="0 0 104 104"><g clip-path="url(#matrixcalc_tile)"><rect width="104" height="104" fill="#0a1626"/>
+          <path d="M22 20 H15 V84 H22 M82 20 H89 V84 H82" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+          <rect class="d1" x="26" y="26" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="45" y="26" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="64" y="26" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="26" y="45" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect class="d2" x="45" y="45" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="64" y="45" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="26" y="64" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect x="45" y="64" width="14" height="14" rx="3" fill="#17324d"/>
+          <rect class="d3" x="64" y="64" width="14" height="14" rx="3" fill="#17324d"/>
+        </g></svg><text x="140" y="44" fill="#e6edf3" font-size="18" font-weight="700">MatrixCalc</text><text x="140" y="68" fill="#9da7b3" font-size="13">Native C++ linear algebra engine</text><text x="140" y="86" fill="#9da7b3" font-size="13">with custom memory management.</text><rect x="140" y="100" width="38" height="20" rx="10" fill="#21262d"/><text x="159.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">C++</text><rect x="184" y="100" width="78" height="20" rx="10" fill="#21262d"/><text x="223.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">wxWidgets</text><rect x="268" y="100" width="80" height="20" rx="10" fill="#21262d"/><text x="308.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Algorithms</text></svg>

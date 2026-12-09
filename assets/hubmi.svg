@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
+          .n{animation:glow 3s ease-in-out infinite}.n2{animation-delay:.6s}.n3{animation-delay:1.2s}.n4{animation-delay:1.8s}
+          @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+          .ln{stroke-dasharray:6 4;animation:flow 2.5s linear infinite}
+          @keyframes flow{to{stroke-dashoffset:-20}}
+        </style><rect x=".5" y=".5" width="419" height="135" rx="14" fill="#161b22" stroke="#30363d"/><defs><clipPath id="hubmi_tile"><rect width="104" height="104" rx="12"/></clipPath></defs><svg x="16" y="16" width="104" height="104" viewBox="0 0 104 104"><g clip-path="url(#hubmi_tile)"><rect width="104" height="104" fill="#0b1629"/>
+          <g class="ln" stroke="#38bdf8" stroke-width="1.8" opacity="0.65">
+            <line x1="52" y1="52" x2="26" y2="28"/>
+            <line x1="52" y1="52" x2="80" y2="30"/>
+            <line x1="52" y1="52" x2="24" y2="74"/>
+            <line x1="52" y1="52" x2="78" y2="76"/>
+            <line x1="26" y1="28" x2="80" y2="30"/>
+          </g>
+          <circle class="n" cx="26" cy="28" r="7" fill="#0ea5e9"/>
+          <circle class="n n2" cx="80" cy="30" r="7" fill="#2dd4bf"/>
+          <circle class="n n3" cx="24" cy="74" r="7" fill="#38bdf8"/>
+          <circle class="n n4" cx="78" cy="76" r="7" fill="#f59e0b"/>
+          <circle cx="52" cy="52" r="12" fill="#0284c7" stroke="#bae6fd" stroke-width="2"/>
+          <path d="M52 45 L54 50 L59 52 L54 54 L52 59 L50 54 L45 52 L50 50 Z" fill="#ffffff"/>
+        </g></svg><text x="140" y="44" fill="#e6edf3" font-size="18" font-weight="700">hubmi.pl</text><text x="140" y="68" fill="#9da7b3" font-size="13">Full-stack AI civic platform with</text><text x="140" y="86" fill="#9da7b3" font-size="13">semantic search &amp; HackYeah 7.35/10.</text><rect x="140" y="100" width="57" height="20" rx="10" fill="#21262d"/><text x="168.5" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">Next.js</text><rect x="203" y="100" width="82" height="20" rx="10" fill="#21262d"/><text x="244.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">PostgreSQL</text><rect x="291" y="100" width="56" height="20" rx="10" fill="#21262d"/><text x="319.0" y="114" text-anchor="middle" fill="#c9d1d9" font-size="11.5">OpenAI</text></svg>
