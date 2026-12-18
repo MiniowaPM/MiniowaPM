@@ -288,8 +288,8 @@ PROJECTS = [
         "file": "ocean.svg",
         "url": "https://www.mikolajmolodecki.eu/projects/ocean-simulation",
         "title": "Ocean Simulation",
-        "line1": "GPU Gerstner wave physics & custom",
-        "line2": "HLSL shaders running at 60+ FPS.",
+        "line1": "Real-time ocean simulation featuring",
+        "line2": "Gerstner wave & FFT HLSL shaders.",
         "tags": ["Unity", "HLSL", "C#"],
         "tile_bg": "#061826",
         "tile_style": """
@@ -367,29 +367,72 @@ PROJECTS = [
         """,
     },
     {
-        "id": "vatsentinel",
-        "file": "vatsentinel.svg",
-        "url": "https://github.com/MiniowaPM/VAT-Sentinel",
-        "title": "VAT Sentinel",
-        "line1": "C++17 AML anomaly detection engine",
-        "line2": "for VAT carousel graph analysis.",
-        "tags": ["C++17", "CMake", "RegTech"],
-        "tile_bg": "#0b1420",
+        "id": "boids",
+        "file": "boids.svg",
+        "url": "https://github.com/MiniowaPM/Boids",
+        "title": "BoidsGPU",
+        "line1": "GPU flocking simulation in C++17",
+        "line2": "with OpenGL 4.3 compute & SSBOs.",
+        "tags": ["C++17", "OpenGL", "GLSL"],
+        "tile_bg": "#071624",
         "tile_style": """
-          .beam{animation:sweep 3.2s ease-in-out infinite}
-          @keyframes sweep{0%,100%{transform:translateY(-22px);opacity:.2}50%{transform:translateY(22px);opacity:.9}}
-          .al{animation:blink 1.6s infinite}
-          @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+          .b1{animation:sw 4.2s ease-in-out infinite}
+          .b2{animation:sw 4.2s ease-in-out -0.6s infinite}
+          .b3{animation:sw 4.2s ease-in-out -1.3s infinite}
+          .b4{animation:sw 4.2s ease-in-out -2.1s infinite}
+          @keyframes sw{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
         """,
         "tile_content": """
-          <path d="M52 14 L82 26 V52 C82 71 69 84 52 90 C35 84 22 71 22 52 V26 Z"
-                fill="#0f2538" stroke="#38bdf8" stroke-width="2.2"/>
-          <g stroke="#2dd4bf" stroke-width="1.5" fill="none" opacity="0.65">
-            <circle cx="42" cy="48" r="4"/><circle cx="62" cy="48" r="4"/><circle cx="52" cy="66" r="4"/>
-            <path d="M46 48 H58 M60 52 L54 62 M44 52 L50 62"/>
+          <defs>
+            <path id="boid_p1" d="M12 78 C24 38, 62 18, 92 26"/>
+            <path id="boid_p2" d="M8 62 C32 28, 64 26, 96 42"/>
+            <path id="boid_p3" d="M16 90 C40 58, 68 42, 94 58"/>
+          </defs>
+          <g fill="none" stroke="#14b8a6" stroke-width="1" opacity="0.22" stroke-dasharray="3 3">
+            <use href="#boid_p1"/><use href="#boid_p2"/><use href="#boid_p3"/>
           </g>
-          <circle class="al" cx="62" cy="48" r="4.5" fill="#f59e0b"/>
-          <rect class="beam" x="25" y="50" width="54" height="3" rx="1.5" fill="#38bdf8"/>
+          <g class="b1">
+            <polygon points="7,0 -4,-3.8 -2,0 -4,3.8" fill="#38bdf8">
+              <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-0.4s">
+                <mpath href="#boid_p1"/>
+              </animateMotion>
+            </polygon>
+            <polygon points="6.5,0 -3.5,-3.2 -1.8,0 -3.5,3.2" fill="#2dd4bf">
+              <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-1.6s">
+                <mpath href="#boid_p1"/>
+              </animateMotion>
+            </polygon>
+          </g>
+          <g class="b2">
+            <polygon points="7.5,0 -4.2,-4 -2,0 -4.2,4" fill="#7dd3fc">
+              <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-0.9s">
+                <mpath href="#boid_p2"/>
+              </animateMotion>
+            </polygon>
+            <polygon points="6,0 -3.4,-3 -1.6,0 -3.4,3" fill="#0ea5e9">
+              <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-2.2s">
+                <mpath href="#boid_p2"/>
+              </animateMotion>
+            </polygon>
+          </g>
+          <g class="b3">
+            <polygon points="6.5,0 -3.6,-3.4 -1.8,0 -3.6,3.4" fill="#2dd4bf">
+              <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-1.1s">
+                <mpath href="#boid_p3"/>
+              </animateMotion>
+            </polygon>
+            <polygon points="5.5,0 -3,-2.8 -1.5,0 -3,2.8" fill="#38bdf8" opacity="0.85">
+              <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-2.8s">
+                <mpath href="#boid_p3"/>
+              </animateMotion>
+            </polygon>
+          </g>
+          <g class="b4" opacity="0.9">
+            <polygon points="36,52 26,48 29,53 26,57" fill="#38bdf8"/>
+            <polygon points="58,36 48,33 51,38 48,42" fill="#2dd4bf"/>
+            <polygon points="72,48 63,45 66,49 63,53" fill="#7dd3fc"/>
+            <polygon points="50,62 41,59 44,63 41,67" fill="#0ea5e9"/>
+          </g>
         """,
     },
     {

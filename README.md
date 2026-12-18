@@ -12,7 +12,7 @@
 </p>
 <p>
   <a href="https://github.com/Schoji/kaucjusz-go"><img src="assets/kaucjusz.svg" width="49.3%" alt="Kaucjusz Go" /></a>
-  <a href="https://github.com/MiniowaPM/VAT-Sentinel"><img src="assets/vatsentinel.svg" width="49.3%" alt="VAT Sentinel" /></a>
+  <a href="https://github.com/MiniowaPM/Boids"><img src="assets/boids.svg" width="49.3%" alt="BoidsGPU" /></a>
 </p>
 <p>
   <a href="https://github.com/MasterSun8/hubmi.pl"><img src="assets/hubmi.svg" width="49.3%" alt="hubmi.pl" /></a>
