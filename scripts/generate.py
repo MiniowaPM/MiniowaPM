@@ -293,8 +293,12 @@ PROJECTS = [
         "tags": ["Unity", "HLSL", "C#"],
         "tile_bg": "#061826",
         "tile_style": """
-          .hull{transform-origin:52px 52px;animation:bob 3.6s ease-in-out infinite}
-          @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(4deg)}}
+          .w1{animation:wave1 6s linear infinite}
+          .w2{animation:wave2 3.8s linear infinite}
+          @keyframes wave1{from{transform:translateX(0)}to{transform:translateX(-104px)}}
+          @keyframes wave2{from{transform:translateX(0)}to{transform:translateX(-104px)}}
+          .hull{transform-origin:52px 58px;animation:bob 3.8s ease-in-out infinite}
+          @keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-3.5px) rotate(3deg)}}
         """,
         "tile_content": """
           <defs>
@@ -302,38 +306,27 @@ PROJECTS = [
               <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.7"/>
               <stop offset="100%" stop-color="#061826" stop-opacity="0"/>
             </radialGradient>
-            <linearGradient id="ocean_w1" x1="0" y1="0" x2="1" y2="1">
+            <linearGradient id="ocean_w1" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#0c4a6e"/>
             </linearGradient>
-            <linearGradient id="ocean_w2" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#14b8a6"/>
+            <linearGradient id="ocean_w2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0369a1"/>
             </linearGradient>
           </defs>
           <rect width="104" height="104" fill="url(#ocean_moon)"/>
           <circle cx="78" cy="22" r="8" fill="#bae6fd" opacity="0.85"/>
-          <path fill="url(#ocean_w1)" opacity="0.85">
-            <animate attributeName="d" dur="4.4s" repeatCount="indefinite"
-              values="M0 58 Q26 46 52 58 T104 58 L104 104 L0 104 Z;
-                      M0 54 Q26 66 52 54 T104 54 L104 104 L0 104 Z;
-                      M0 58 Q26 46 52 58 T104 58 L104 104 L0 104 Z"/>
-          </path>
-          <g class="hull">
-            <path d="M32 54 L72 54 L66 63 L38 63 Z" fill="#e0f2fe"/>
-            <path d="M44 54 L44 43 L60 43 L62 54 Z" fill="#7dd3fc"/>
-            <rect x="49" y="37" width="4" height="6" rx="1" fill="#38bdf8"/>
+          <g class="w1" opacity="0.82">
+            <path d="M0 60 Q26 52 52 60 T104 60 T156 60 T208 60 L208 104 L0 104 Z" fill="url(#ocean_w1)"/>
           </g>
-          <path fill="url(#ocean_w2)" opacity="0.9">
-            <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
-              values="M0 68 Q26 78 52 68 T104 68 L104 104 L0 104 Z;
-                      M0 72 Q26 60 52 72 T104 72 L104 104 L0 104 Z;
-                      M0 68 Q26 78 52 68 T104 68 L104 104 Z"/>
-          </path>
-          <path fill="none" stroke="#99f6e4" stroke-width="1.5" opacity="0.75">
-            <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
-              values="M0 68 Q26 78 52 68 T104 68;
-                      M0 72 Q26 60 52 72 T104 72;
-                      M0 68 Q26 78 52 68 T104 68"/>
-          </path>
+          <g class="hull">
+            <path d="M32 58 L72 58 L66 68 L38 68 Z" fill="#e0f2fe"/>
+            <path d="M44 58 L44 47 L60 47 L62 58 Z" fill="#7dd3fc"/>
+            <rect x="49" y="41" width="4" height="6" rx="1" fill="#38bdf8"/>
+          </g>
+          <g class="w2">
+            <path d="M0 69 Q26 62 52 69 T104 69 T156 69 T208 69 L208 104 L0 104 Z" fill="url(#ocean_w2)" opacity="0.95"/>
+            <path d="M0 69 Q26 62 52 69 T104 69 T156 69 T208 69" fill="none" stroke="#99f6e4" stroke-width="1.6" opacity="0.8"/>
+          </g>
         """,
     },
     {
@@ -346,7 +339,7 @@ PROJECTS = [
         "tags": ["Spring Boot", "PostGIS", "Flutter"],
         "tile_bg": "#081c1a",
         "tile_style": """
-          .pr{transform-origin:52px 62px;animation:pulse 2.6s ease-out infinite}
+          .pr{transform-origin:52px 68px;animation:pulse 2.6s ease-out infinite}
           .pr2{animation-delay:1.3s}
           @keyframes pulse{0%{opacity:.85;transform:scale(.4)}100%{opacity:0;transform:scale(1.35)}}
           .pin{animation:hop 2.6s ease-in-out infinite}
@@ -375,64 +368,41 @@ PROJECTS = [
         "line2": "with OpenGL 4.3 compute & SSBOs.",
         "tags": ["C++17", "OpenGL", "GLSL"],
         "tile_bg": "#071624",
-        "tile_style": """
-          .b1{animation:sw 4.2s ease-in-out infinite}
-          .b2{animation:sw 4.2s ease-in-out -0.6s infinite}
-          .b3{animation:sw 4.2s ease-in-out -1.3s infinite}
-          .b4{animation:sw 4.2s ease-in-out -2.1s infinite}
-          @keyframes sw{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
-        """,
+        "tile_style": "",
         "tile_content": """
           <defs>
-            <path id="boid_p1" d="M12 78 C24 38, 62 18, 92 26"/>
-            <path id="boid_p2" d="M8 62 C32 28, 64 26, 96 42"/>
-            <path id="boid_p3" d="M16 90 C40 58, 68 42, 94 58"/>
+            <path id="boid_p1" d="M-14 82 C20 36, 62 14, 118 24"/>
+            <path id="boid_p2" d="M-14 66 C26 26, 64 24, 118 44"/>
+            <path id="boid_p3" d="M-14 96 C34 56, 68 38, 118 60"/>
+            <path id="boid_p4" d="M-14 52 C22 42, 60 56, 118 32"/>
           </defs>
-          <g fill="none" stroke="#14b8a6" stroke-width="1" opacity="0.22" stroke-dasharray="3 3">
+          <g fill="none" stroke="#14b8a6" stroke-width="1" opacity="0.2" stroke-dasharray="3 3">
             <use href="#boid_p1"/><use href="#boid_p2"/><use href="#boid_p3"/>
           </g>
-          <g class="b1">
-            <polygon points="7,0 -4,-3.8 -2,0 -4,3.8" fill="#38bdf8">
-              <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-0.4s">
-                <mpath href="#boid_p1"/>
-              </animateMotion>
-            </polygon>
-            <polygon points="6.5,0 -3.5,-3.2 -1.8,0 -3.5,3.2" fill="#2dd4bf">
-              <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-1.6s">
-                <mpath href="#boid_p1"/>
-              </animateMotion>
-            </polygon>
-          </g>
-          <g class="b2">
-            <polygon points="7.5,0 -4.2,-4 -2,0 -4.2,4" fill="#7dd3fc">
-              <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-0.9s">
-                <mpath href="#boid_p2"/>
-              </animateMotion>
-            </polygon>
-            <polygon points="6,0 -3.4,-3 -1.6,0 -3.4,3" fill="#0ea5e9">
-              <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-2.2s">
-                <mpath href="#boid_p2"/>
-              </animateMotion>
-            </polygon>
-          </g>
-          <g class="b3">
-            <polygon points="6.5,0 -3.6,-3.4 -1.8,0 -3.6,3.4" fill="#2dd4bf">
-              <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-1.1s">
-                <mpath href="#boid_p3"/>
-              </animateMotion>
-            </polygon>
-            <polygon points="5.5,0 -3,-2.8 -1.5,0 -3,2.8" fill="#38bdf8" opacity="0.85">
-              <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" keyPoints="0;1" keyTimes="0;1" begin="-2.8s">
-                <mpath href="#boid_p3"/>
-              </animateMotion>
-            </polygon>
-          </g>
-          <g class="b4" opacity="0.9">
-            <polygon points="36,52 26,48 29,53 26,57" fill="#38bdf8"/>
-            <polygon points="58,36 48,33 51,38 48,42" fill="#2dd4bf"/>
-            <polygon points="72,48 63,45 66,49 63,53" fill="#7dd3fc"/>
-            <polygon points="50,62 41,59 44,63 41,67" fill="#0ea5e9"/>
-          </g>
+          <polygon points="7,0 -4,-3.8 -2,0 -4,3.8" fill="#38bdf8">
+            <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" begin="-0.5s"><mpath href="#boid_p1"/></animateMotion>
+          </polygon>
+          <polygon points="6.2,0 -3.5,-3.2 -1.8,0 -3.5,3.2" fill="#2dd4bf">
+            <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" begin="-1.7s"><mpath href="#boid_p1"/></animateMotion>
+          </polygon>
+          <polygon points="5.8,0 -3.2,-3 -1.6,0 -3.2,3" fill="#7dd3fc">
+            <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto" begin="-2.9s"><mpath href="#boid_p1"/></animateMotion>
+          </polygon>
+          <polygon points="7.5,0 -4.2,-4 -2,0 -4.2,4" fill="#7dd3fc">
+            <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" begin="-0.9s"><mpath href="#boid_p2"/></animateMotion>
+          </polygon>
+          <polygon points="6,0 -3.4,-3 -1.6,0 -3.4,3" fill="#0ea5e9">
+            <animateMotion dur="3.2s" repeatCount="indefinite" rotate="auto" begin="-2.3s"><mpath href="#boid_p2"/></animateMotion>
+          </polygon>
+          <polygon points="6.5,0 -3.6,-3.4 -1.8,0 -3.6,3.4" fill="#2dd4bf">
+            <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" begin="-1.1s"><mpath href="#boid_p3"/></animateMotion>
+          </polygon>
+          <polygon points="5.6,0 -3,-2.8 -1.5,0 -3,2.8" fill="#38bdf8" opacity="0.88">
+            <animateMotion dur="4.0s" repeatCount="indefinite" rotate="auto" begin="-2.8s"><mpath href="#boid_p3"/></animateMotion>
+          </polygon>
+          <polygon points="6.2,0 -3.5,-3.2 -1.8,0 -3.5,3.2" fill="#0ea5e9" opacity="0.9">
+            <animateMotion dur="3.8s" repeatCount="indefinite" rotate="auto" begin="-1.5s"><mpath href="#boid_p4"/></animateMotion>
+          </polygon>
         """,
     },
     {
@@ -535,18 +505,18 @@ PROJECTS = [
         "tags": ["Next.js", "TypeScript", "Algorithms"],
         "tile_bg": "#0c1929",
         "tile_style": """
-          .rt{stroke-dasharray:125;stroke-dashoffset:125;animation:draw 4s ease-in-out infinite}
-          @keyframes draw{0%{stroke-dashoffset:125}60%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+          .rt{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 4s ease-in-out infinite}
+          @keyframes draw{0%{stroke-dashoffset:120}60%,88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
         """,
         "tile_content": """
           <g fill="none" stroke="#2c4969" stroke-width="2.4">
             <rect x="12" y="12" width="80" height="80" rx="4"/>
             <path d="M12 44 H40 M60 44 H92 M40 12 V30 M60 60 V92 M12 70 H34"/>
           </g>
-          <path class="rt" d="M22 82 V58 H50 V26 H78" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="22" cy="82" r="5" fill="#38bdf8"/>
-          <path d="M78 14 a8 8 0 0 1 8 8 c0 6 -8 14 -8 14 s-8 -8 -8 -14 a8 8 0 0 1 8 -8z" fill="#f43f5e"/>
-          <circle cx="78" cy="22" r="3" fill="#0c1929"/>
+          <path class="rt" d="M22 81 H48 V33 H78" fill="none" stroke="#2dd4bf" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="22" cy="81" r="4.8" fill="#38bdf8"/>
+          <path d="M78 13 a7.5 7.5 0 0 1 7.5 7.5 c0 5.5 -7.5 13 -7.5 13 s-7.5 -7.5 -7.5 -13 a7.5 7.5 0 0 1 7.5 -7.5z" fill="#f43f5e"/>
+          <circle cx="78" cy="20.5" r="2.8" fill="#0c1929"/>
         """,
     },
     {
@@ -586,18 +556,18 @@ PROJECTS = [
         "tile_bg": "#0c1726",
         "tile_style": """
           .dot{animation:ping 1.8s ease-in-out infinite}
-          @keyframes ping{0%,100%{opacity:1;r:4}50%{opacity:.4;r:6}}
-          .chk{stroke-dasharray:30;stroke-dashoffset:30;animation:ok 3.4s ease-in-out infinite}
-          @keyframes ok{0%,15%{stroke-dashoffset:30}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:30}}
+          @keyframes ping{0%,100%{opacity:1;r:4}50%{opacity:.4;r:5.5}}
+          .chk{stroke-dasharray:26;stroke-dashoffset:26;animation:ok 3.4s ease-in-out infinite}
+          @keyframes ok{0%,15%{stroke-dashoffset:26}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:26}}
         """,
         "tile_content": """
           <path d="M16 32 H88 V45 A7 7 0 0 0 88 59 V72 H16 V59 A7 7 0 0 0 16 45 Z"
                 fill="#112840" stroke="#38bdf8" stroke-width="2"/>
-          <line x1="64" y1="34" x2="64" y2="70" stroke="#2c4e70" stroke-width="1.8" stroke-dasharray="4 3"/>
-          <rect x="24" y="42" width="30" height="5" rx="2.5" fill="#38bdf8" opacity="0.8"/>
-          <rect x="24" y="52" width="22" height="4" rx="2" fill="#64748b"/>
-          <rect x="24" y="60" width="26" height="4" rx="2" fill="#475569"/>
-          <path class="chk" d="M71 52 L75 56 L83 47" fill="none" stroke="#2dd4bf" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="58" y1="34" x2="58" y2="70" stroke="#2c4e70" stroke-width="1.8" stroke-dasharray="4 3"/>
+          <rect x="24" y="42" width="26" height="5" rx="2.5" fill="#38bdf8" opacity="0.85"/>
+          <rect x="24" y="52" width="18" height="4" rx="2" fill="#64748b"/>
+          <rect x="24" y="60" width="22" height="4" rx="2" fill="#475569"/>
+          <path class="chk" d="M64 52 L68.5 56.5 L76 47" fill="none" stroke="#2dd4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
           <circle class="dot" cx="84" cy="20" r="4" fill="#2dd4bf"/>
         """,
     },

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="136" viewBox="0 0 420 136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><style>
-          .pr{transform-origin:52px 62px;animation:pulse 2.6s ease-out infinite}
+          .pr{transform-origin:52px 68px;animation:pulse 2.6s ease-out infinite}
           .pr2{animation-delay:1.3s}
           @keyframes pulse{0%{opacity:.85;transform:scale(.4)}100%{opacity:0;transform:scale(1.35)}}
           .pin{animation:hop 2.6s ease-in-out infinite}
